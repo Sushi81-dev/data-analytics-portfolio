@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumi+ VIP Retention Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root{--pink:#F7A1C4;--pink-d:#D9508A;--pink-l:#FFE4EE;--yel:#FFD966;--yel-l:#FFF6D6;--cream:#FFFDF7;--ink:#3D2A33;--muted:#7A5C68}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;background:linear-gradient(180deg,var(--pink-l),var(--yel-l));color:var(--ink)}
+  .wrap{max-width:1200px;margin:0 auto;padding:32px 20px 48px}
+  header h1{margin:0;font-size:30px;color:var(--pink-d)}
+  header p{margin:6px 0 0;color:var(--muted)}
+  .tag{display:inline-block;margin-top:10px;padding:4px 12px;border-radius:999px;background:var(--yel);font-size:12px;font-weight:600}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:24px 0}
+  .kpi{background:var(--cream);border-radius:18px;padding:18px 20px;box-shadow:0 4px 0 #F9C6DA}
+  .kpi .v{font-size:28px;font-weight:700;color:var(--pink-d)}
+  .kpi .l{font-size:13px;color:var(--muted);margin-top:4px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:18px}
+  .card{background:var(--cream);border-radius:18px;padding:18px 20px;box-shadow:0 4px 0 #F9E3A0;min-width:0}
+  .card h2{margin:0 0 4px;font-size:17px}
+  .card p{margin:0 0 12px;font-size:13px;color:var(--muted)}
+  .box{position:relative;height:280px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:8px 6px;text-align:left;border-bottom:1px solid #F6D9E4}
+  th{color:var(--muted);font-weight:600}
+  .tw{overflow-x:auto}
+  .pill{padding:2px 8px;border-radius:999px;font-weight:600}
+  .hi{background:#FFE08A}.lo{background:#FFD0E0}
+  .insights{margin-top:18px}
+  .insights li{margin:8px 0}
+  footer{margin-top:28px;font-size:12px;color:var(--muted);text-align:center}
+  @media (max-width:520px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Lumi+ VIP Retention &amp; Reactivation</h1>
+    <p>FY2025 performance of a premium subscription program · 400 VIP customers · 8 account managers</p>
+    <span class="tag">Synthetic data · portfolio project by Susmita Mukherjee</span>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="grid">
+    <div class="card"><h2>Revenue &amp; active customers</h2><p>Revenue fell as the active base shrank, while revenue per active customer rose.</p><div class="box"><canvas id="rev"></canvas></div></div>
+    <div class="card"><h2>Retention vs reactivation rate</h2><p>Share of last month's actives kept, and of last month's lapsed brought back.</p><div class="box"><canvas id="ret"></canvas></div></div>
+    <div class="card"><h2>Reactivation campaigns</h2><p>Win rate by channel. Personal calls win back the most customers.</p><div class="box"><canvas id="camp"></canvas></div></div>
+    <div class="card"><h2>QA score vs retention by manager</h2><p>Higher call quality goes with better retention.</p><div class="box"><canvas id="qa"></canvas></div></div>
+    <div class="card"><h2>Tier performance</h2><p>Diamond is 11% of customers but 40% of revenue.</p><div class="tw"><table id="tiers"></table></div></div>
+    <div class="card"><h2>Account manager scorecard</h2><p>Sorted by average QA score.</p><div class="tw"><table id="mgrs"></table></div></div>
+  </section>
+
+  <section class="card insights">
+    <h2>Key insights &amp; recommendations</h2>
+    <ul id="ins"></ul>
+  </section>
+
+  <footer>All customers, managers and figures are fictional, generated for demonstration.</footer>
+</div>
+<script>
+const D = /*__DATA__*/null;
+const PINK='#F7A1C4', PINKD='#D9508A', YEL='#FFD966', YELD='#E0A800', INK='#3D2A33';
+Chart.defaults.font.family='Inter,system-ui,sans-serif'; Chart.defaults.color='#7A5C68';
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const h=D.headline, m=D.monthly;
+const kpis=[[usd(h.total_revenue_usd),'Total revenue (FY2025)'],[h.customers,'VIP customers'],
+  [h.avg_monthly_retention_pct+'%','Avg monthly retention'],[h.avg_monthly_reactivation_pct+'%','Avg monthly reactivation'],
+  [h.qa_retention_correlation,'QA ↔ retention correlation']];
+document.getElementById('kpis').innerHTML=kpis.map(([v,l])=>`<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+const months=m.map(r=>r.month.slice(5)==='01'?'Jan':new Date(r.month+'-01').toLocaleString('en',{month:'short'}));
+const opts={responsive:true,maintainAspectRatio:false,plugins:{legend:{position:'bottom'}}};
+new Chart(rev,{data:{labels:months,datasets:[
+  {type:'bar',label:'Revenue (USD)',data:m.map(r=>r.revenue_usd),backgroundColor:PINK,borderRadius:6,yAxisID:'y'},
+  {type:'line',label:'Active customers',data:m.map(r=>r.active_customers),borderColor:YELD,backgroundColor:YEL,tension:.35,yAxisID:'y1'}]},
+  options:{...opts,scales:{y:{ticks:{callback:v=>'$'+v/1000+'k'}},y1:{position:'right',grid:{display:false}}}}});
+new Chart(ret,{type:'line',data:{labels:months.slice(1),datasets:[
+  {label:'Retention %',data:m.slice(1).map(r=>r.retention_rate),borderColor:PINKD,backgroundColor:PINK,tension:.35,yAxisID:'y'},
+  {label:'Reactivation %',data:m.slice(1).map(r=>r.reactivation_rate),borderColor:YELD,backgroundColor:YEL,tension:.35,yAxisID:'y1'}]},
+  options:{...opts,scales:{y:{min:88,max:100},y1:{position:'right',min:0,max:12,grid:{display:false}}}}});
+const c=D.campaigns;
+new Chart(camp,{type:'bar',data:{labels:c.map(r=>r.campaign_type),datasets:[
+  {label:'Win rate %',data:c.map(r=>r.win_rate_pct),backgroundColor:[PINKD,PINK,YEL],borderRadius:8}]},
+  options:{...opts,indexAxis:'y',plugins:{legend:{display:false},tooltip:{callbacks:{afterLabel:(x)=>`Cost per win: ${usd(c[x.dataIndex].cost_per_win_usd)}`}}}}});
+const g=D.managers;
+new Chart(qa,{type:'scatter',data:{datasets:[{label:'Managers',data:g.map(r=>({x:r.avg_qa_score,y:r.retention_rate_pct,n:r.manager_name})),
+  backgroundColor:PINKD,pointRadius:7}]},options:{...opts,plugins:{legend:{display:false},tooltip:{callbacks:{label:x=>`${x.raw.n}: QA ${x.raw.x}, retention ${x.raw.y}%`}}},
+  scales:{x:{title:{display:true,text:'Avg QA score'}},y:{title:{display:true,text:'Retention %'}}}}});
+const t=D.tiers;
+tiers.innerHTML='<tr><th>Tier</th><th>Customers</th><th>Revenue</th><th>Share</th><th>H2 vs H1</th></tr>'+
+  t.map(r=>`<tr><td>${r.tier}</td><td>${r.customers}</td><td>${usd(r.revenue_usd)}</td><td>${r.share_of_revenue_pct}%</td><td>${r.h2_vs_h1_pct}%</td></tr>`).join('');
+mgrs.innerHTML='<tr><th>Manager</th><th>QA</th><th>Violations</th><th>Retention</th><th>Revenue</th></tr>'+
+  g.map((r,i)=>`<tr><td>${r.manager_name}</td><td><span class="pill ${i<2?'hi':i>=g.length-2?'lo':''}">${r.avg_qa_score}</span></td><td>${r.violations}</td><td>${r.retention_rate_pct}%</td><td>${usd(r.revenue_usd)}</td></tr>`).join('');
+const call=c.find(r=>r.campaign_type==='Personal call'), offer=c.find(r=>r.campaign_type==='Personalised offer'), em=c.find(r=>r.campaign_type==='Email');
+const gap=D.diamond_m04_gap, first=m[0], last=m[m.length-1];
+ins.innerHTML=[
+ `<b>The active base shrank ${Math.round((1-last.active_customers/first.active_customers)*100)}%</b> (${first.active_customers} → ${last.active_customers}), but revenue per active customer rose from ${usd(first.arpu_usd)} to ${usd(last.arpu_usd)}. The customers who stay are worth more, so winning back lapsed customers is the biggest lever.`,
+ `<b>Personal calls win back ${call.win_rate_pct}% of lapsed customers</b>, vs ${offer.win_rate_pct}% for personalised offers and ${em.win_rate_pct}% for email, at ${usd(call.cost_per_win_usd)} per win vs ${usd(offer.cost_per_win_usd)} for offers. Move offer budget into call capacity.`,
+ `<b>QA quality predicts retention</b> (correlation ${h.qa_retention_correlation}). The lowest-scoring manager, ${g[g.length-1].manager_name}, also logs the most violations (${g[g.length-1].violations}). Targeted coaching for the bottom three should come first.`,
+ `<b>Service gap alert:</b> Diamond revenue for Rohan Iyer's book fell ${Math.abs(gap.change_pct)}% from Mar–May to Jun–Aug, the same months his QA score dipped. A backup manager for Diamond clients would reduce this risk.`
+].map(s=>`<li>${s}</li>`).join('');
+</script>
+</body>
+</html>
