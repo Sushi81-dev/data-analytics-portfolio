@@ -1,0 +1,236 @@
+{
+  "headline": {
+    "customers": 400,
+    "total_revenue_usd": 1797125,
+    "avg_monthly_retention_pct": 94.7,
+    "avg_monthly_reactivation_pct": 5.9,
+    "qa_retention_correlation": 0.82
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "active_customers": 379,
+      "revenue_usd": 178272.0,
+      "retention_rate": NaN,
+      "reactivation_rate": NaN,
+      "arpu_usd": 470.0
+    },
+    {
+      "month": "2025-02",
+      "active_customers": 352,
+      "revenue_usd": 161539.0,
+      "retention_rate": 92.6,
+      "reactivation_rate": 4.8,
+      "arpu_usd": 459.0
+    },
+    {
+      "month": "2025-03",
+      "active_customers": 338,
+      "revenue_usd": 164628.0,
+      "retention_rate": 95.7,
+      "reactivation_rate": 2.1,
+      "arpu_usd": 487.0
+    },
+    {
+      "month": "2025-04",
+      "active_customers": 326,
+      "revenue_usd": 160760.0,
+      "retention_rate": 95.0,
+      "reactivation_rate": 8.1,
+      "arpu_usd": 493.0
+    },
+    {
+      "month": "2025-05",
+      "active_customers": 314,
+      "revenue_usd": 153656.0,
+      "retention_rate": 94.8,
+      "reactivation_rate": 6.8,
+      "arpu_usd": 489.0
+    },
+    {
+      "month": "2025-06",
+      "active_customers": 301,
+      "revenue_usd": 141950.0,
+      "retention_rate": 94.3,
+      "reactivation_rate": 5.8,
+      "arpu_usd": 472.0
+    },
+    {
+      "month": "2025-07",
+      "active_customers": 289,
+      "revenue_usd": 128956.0,
+      "retention_rate": 93.7,
+      "reactivation_rate": 7.1,
+      "arpu_usd": 446.0
+    },
+    {
+      "month": "2025-08",
+      "active_customers": 284,
+      "revenue_usd": 131229.0,
+      "retention_rate": 95.2,
+      "reactivation_rate": 8.1,
+      "arpu_usd": 462.0
+    },
+    {
+      "month": "2025-09",
+      "active_customers": 280,
+      "revenue_usd": 141513.0,
+      "retention_rate": 95.4,
+      "reactivation_rate": 7.8,
+      "arpu_usd": 505.0
+    },
+    {
+      "month": "2025-10",
+      "active_customers": 274,
+      "revenue_usd": 142149.0,
+      "retention_rate": 95.7,
+      "reactivation_rate": 5.0,
+      "arpu_usd": 519.0
+    },
+    {
+      "month": "2025-11",
+      "active_customers": 267,
+      "revenue_usd": 144726.0,
+      "retention_rate": 94.5,
+      "reactivation_rate": 6.3,
+      "arpu_usd": 542.0
+    },
+    {
+      "month": "2025-12",
+      "active_customers": 257,
+      "revenue_usd": 147749.0,
+      "retention_rate": 94.8,
+      "reactivation_rate": 3.0,
+      "arpu_usd": 575.0
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "Gold",
+      "customers": 216,
+      "revenue_usd": 389430.0,
+      "share_of_revenue_pct": 21.7,
+      "active_rate_pct": 75.3,
+      "h2_vs_h1_pct": -15.2
+    },
+    {
+      "tier": "Platinum",
+      "customers": 140,
+      "revenue_usd": 681275.0,
+      "share_of_revenue_pct": 37.9,
+      "active_rate_pct": 76.0,
+      "h2_vs_h1_pct": -17.4
+    },
+    {
+      "tier": "Diamond",
+      "customers": 44,
+      "revenue_usd": 726421.0,
+      "share_of_revenue_pct": 40.4,
+      "active_rate_pct": 82.2,
+      "h2_vs_h1_pct": -7.3
+    }
+  ],
+  "campaigns": [
+    {
+      "campaign_type": "Personal call",
+      "sent": 198,
+      "reactivated": 50,
+      "win_rate_pct": 25.3,
+      "total_cost_usd": 2376.0,
+      "cost_per_win_usd": 47.5,
+      "est_month1_revenue_usd": 24544.0,
+      "roi_x": 10.3
+    },
+    {
+      "campaign_type": "Personalised offer",
+      "sent": 215,
+      "reactivated": 30,
+      "win_rate_pct": 14.0,
+      "total_cost_usd": 7525.0,
+      "cost_per_win_usd": 250.8,
+      "est_month1_revenue_usd": 14727.0,
+      "roi_x": 2.0
+    },
+    {
+      "campaign_type": "Email",
+      "sent": 270,
+      "reactivated": 18,
+      "win_rate_pct": 6.7,
+      "total_cost_usd": 135.0,
+      "cost_per_win_usd": 7.5,
+      "est_month1_revenue_usd": 8836.0,
+      "roi_x": 65.5
+    }
+  ],
+  "managers": [
+    {
+      "account_manager_id": "M05",
+      "manager_name": "Tara Bose",
+      "avg_qa_score": 93.5,
+      "violations": 8,
+      "retention_rate_pct": 95.7,
+      "revenue_usd": 247476.0
+    },
+    {
+      "account_manager_id": "M01",
+      "manager_name": "Aria Sen",
+      "avg_qa_score": 91.3,
+      "violations": 15,
+      "retention_rate_pct": 95.6,
+      "revenue_usd": 303452.0
+    },
+    {
+      "account_manager_id": "M03",
+      "manager_name": "Meera Das",
+      "avg_qa_score": 89.0,
+      "violations": 21,
+      "retention_rate_pct": 96.7,
+      "revenue_usd": 231914.0
+    },
+    {
+      "account_manager_id": "M08",
+      "manager_name": "Ishaan Roy",
+      "avg_qa_score": 87.6,
+      "violations": 17,
+      "retention_rate_pct": 97.1,
+      "revenue_usd": 213806.0
+    },
+    {
+      "account_manager_id": "M06",
+      "manager_name": "Vikram Nair",
+      "avg_qa_score": 80.8,
+      "violations": 34,
+      "retention_rate_pct": 92.8,
+      "revenue_usd": 249864.0
+    },
+    {
+      "account_manager_id": "M02",
+      "manager_name": "Kabir Rao",
+      "avg_qa_score": 76.6,
+      "violations": 44,
+      "retention_rate_pct": 92.7,
+      "revenue_usd": 140491.0
+    },
+    {
+      "account_manager_id": "M07",
+      "manager_name": "Zoya Khan",
+      "avg_qa_score": 74.5,
+      "violations": 34,
+      "retention_rate_pct": 93.6,
+      "revenue_usd": 227550.0
+    },
+    {
+      "account_manager_id": "M04",
+      "manager_name": "Rohan Iyer",
+      "avg_qa_score": 66.8,
+      "violations": 50,
+      "retention_rate_pct": 92.5,
+      "revenue_usd": 182573.0
+    }
+  ],
+  "diamond_m04_gap": {
+    "q_before_usd": 17662,
+    "q_after_usd": 13261,
+    "change_pct": -24.9
+  }
+}

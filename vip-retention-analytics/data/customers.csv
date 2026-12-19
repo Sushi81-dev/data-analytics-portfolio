@@ -1,0 +1,401 @@
+customer_id,tier,account_manager_id,signup_month,acquisition_channel
+C0001,Platinum,M01,2024-10,Paid Social
+C0002,Gold,M03,2023-12,Organic
+C0003,Platinum,M05,2024-12,Partner
+C0004,Platinum,M08,2024-07,Referral
+C0005,Gold,M06,2024-04,Organic
+C0006,Diamond,M07,2024-10,Organic
+C0007,Platinum,M05,2024-01,Paid Social
+C0008,Platinum,M01,2024-06,Organic
+C0009,Gold,M04,2023-07,Referral
+C0010,Gold,M08,2024-12,Partner
+C0011,Gold,M01,2024-03,Organic
+C0012,Diamond,M08,2024-07,Organic
+C0013,Platinum,M06,2023-12,Partner
+C0014,Platinum,M03,2024-09,Referral
+C0015,Gold,M07,2023-02,Organic
+C0016,Gold,M07,2023-03,Partner
+C0017,Platinum,M01,2024-01,Partner
+C0018,Gold,M01,2024-06,Referral
+C0019,Platinum,M06,2024-08,Referral
+C0020,Platinum,M08,2023-11,Organic
+C0021,Platinum,M01,2024-04,Organic
+C0022,Gold,M06,2024-02,Referral
+C0023,Diamond,M02,2024-12,Organic
+C0024,Diamond,M06,2024-04,Paid Social
+C0025,Platinum,M05,2023-11,Paid Social
+C0026,Gold,M01,2024-12,Organic
+C0027,Gold,M06,2023-03,Referral
+C0028,Gold,M08,2024-12,Organic
+C0029,Gold,M07,2023-04,Partner
+C0030,Platinum,M01,2023-07,Organic
+C0031,Platinum,M02,2024-08,Referral
+C0032,Diamond,M02,2024-06,Referral
+C0033,Gold,M04,2024-12,Referral
+C0034,Gold,M02,2024-06,Paid Social
+C0035,Gold,M07,2024-04,Paid Social
+C0036,Gold,M07,2023-09,Referral
+C0037,Gold,M07,2023-01,Paid Social
+C0038,Gold,M02,2023-03,Partner
+C0039,Gold,M01,2023-08,Referral
+C0040,Platinum,M08,2023-01,Referral
+C0041,Gold,M03,2024-01,Organic
+C0042,Platinum,M06,2024-07,Paid Social
+C0043,Platinum,M08,2024-12,Referral
+C0044,Gold,M01,2023-12,Referral
+C0045,Platinum,M01,2024-10,Organic
+C0046,Platinum,M01,2024-12,Partner
+C0047,Gold,M02,2024-09,Referral
+C0048,Gold,M01,2023-12,Paid Social
+C0049,Platinum,M07,2023-08,Organic
+C0050,Gold,M05,2024-12,Partner
+C0051,Gold,M08,2023-06,Organic
+C0052,Gold,M07,2023-10,Organic
+C0053,Platinum,M08,2023-02,Partner
+C0054,Platinum,M02,2024-08,Partner
+C0055,Platinum,M03,2024-04,Organic
+C0056,Platinum,M07,2023-03,Referral
+C0057,Gold,M02,2023-06,Paid Social
+C0058,Platinum,M01,2024-02,Partner
+C0059,Gold,M06,2024-01,Referral
+C0060,Gold,M07,2024-08,Referral
+C0061,Platinum,M08,2023-07,Paid Social
+C0062,Gold,M08,2024-11,Paid Social
+C0063,Platinum,M01,2023-11,Paid Social
+C0064,Platinum,M07,2024-08,Referral
+C0065,Platinum,M07,2023-06,Organic
+C0066,Platinum,M06,2023-01,Partner
+C0067,Platinum,M07,2023-02,Partner
+C0068,Gold,M07,2023-09,Paid Social
+C0069,Gold,M04,2024-11,Organic
+C0070,Gold,M01,2023-02,Organic
+C0071,Gold,M04,2023-09,Paid Social
+C0072,Gold,M02,2023-03,Organic
+C0073,Platinum,M01,2024-11,Partner
+C0074,Gold,M01,2024-05,Referral
+C0075,Gold,M06,2024-07,Paid Social
+C0076,Gold,M05,2024-06,Partner
+C0077,Gold,M05,2024-04,Referral
+C0078,Platinum,M06,2024-07,Organic
+C0079,Platinum,M05,2023-01,Referral
+C0080,Platinum,M06,2024-09,Referral
+C0081,Platinum,M01,2024-06,Referral
+C0082,Gold,M07,2024-06,Referral
+C0083,Platinum,M04,2023-10,Partner
+C0084,Gold,M02,2024-08,Referral
+C0085,Gold,M07,2023-10,Organic
+C0086,Gold,M06,2023-02,Referral
+C0087,Platinum,M01,2024-10,Referral
+C0088,Gold,M02,2023-06,Organic
+C0089,Gold,M01,2023-03,Organic
+C0090,Gold,M03,2024-03,Paid Social
+C0091,Gold,M01,2023-06,Organic
+C0092,Platinum,M06,2024-09,Partner
+C0093,Gold,M05,2023-11,Organic
+C0094,Gold,M08,2023-01,Organic
+C0095,Gold,M06,2024-11,Paid Social
+C0096,Platinum,M05,2024-01,Partner
+C0097,Gold,M05,2023-07,Organic
+C0098,Gold,M01,2024-05,Organic
+C0099,Gold,M01,2024-01,Organic
+C0100,Diamond,M05,2023-01,Referral
+C0101,Diamond,M01,2024-07,Referral
+C0102,Platinum,M01,2023-10,Organic
+C0103,Gold,M02,2024-05,Organic
+C0104,Diamond,M08,2024-10,Referral
+C0105,Platinum,M04,2024-03,Partner
+C0106,Platinum,M06,2024-05,Paid Social
+C0107,Gold,M04,2023-07,Referral
+C0108,Gold,M02,2023-06,Organic
+C0109,Gold,M03,2023-10,Organic
+C0110,Diamond,M01,2024-09,Organic
+C0111,Gold,M07,2024-01,Paid Social
+C0112,Gold,M02,2023-09,Partner
+C0113,Gold,M04,2024-07,Partner
+C0114,Platinum,M08,2024-09,Partner
+C0115,Gold,M05,2024-10,Partner
+C0116,Platinum,M04,2023-08,Partner
+C0117,Platinum,M05,2024-06,Organic
+C0118,Platinum,M07,2024-03,Organic
+C0119,Gold,M03,2023-11,Organic
+C0120,Platinum,M06,2023-10,Referral
+C0121,Platinum,M07,2023-03,Organic
+C0122,Platinum,M05,2023-07,Paid Social
+C0123,Gold,M04,2024-02,Referral
+C0124,Gold,M02,2024-10,Referral
+C0125,Gold,M02,2024-09,Organic
+C0126,Gold,M08,2023-05,Organic
+C0127,Gold,M05,2024-05,Organic
+C0128,Gold,M03,2023-03,Partner
+C0129,Gold,M04,2024-05,Referral
+C0130,Platinum,M05,2023-09,Paid Social
+C0131,Gold,M05,2023-11,Organic
+C0132,Diamond,M06,2024-06,Referral
+C0133,Platinum,M03,2023-11,Referral
+C0134,Gold,M06,2024-08,Paid Social
+C0135,Platinum,M04,2024-01,Paid Social
+C0136,Gold,M08,2024-12,Organic
+C0137,Diamond,M02,2024-04,Partner
+C0138,Gold,M02,2023-08,Organic
+C0139,Platinum,M04,2024-07,Partner
+C0140,Gold,M05,2023-10,Organic
+C0141,Gold,M06,2024-01,Organic
+C0142,Gold,M04,2023-04,Paid Social
+C0143,Diamond,M08,2023-03,Organic
+C0144,Platinum,M04,2024-02,Referral
+C0145,Gold,M02,2023-05,Referral
+C0146,Gold,M01,2024-12,Organic
+C0147,Gold,M08,2024-09,Paid Social
+C0148,Gold,M02,2024-05,Partner
+C0149,Gold,M08,2024-06,Partner
+C0150,Gold,M03,2024-03,Organic
+C0151,Platinum,M01,2023-02,Referral
+C0152,Diamond,M03,2023-10,Organic
+C0153,Gold,M05,2023-12,Organic
+C0154,Platinum,M04,2024-10,Organic
+C0155,Gold,M07,2023-06,Partner
+C0156,Platinum,M05,2023-12,Partner
+C0157,Gold,M04,2023-09,Paid Social
+C0158,Platinum,M06,2023-04,Referral
+C0159,Platinum,M08,2023-03,Referral
+C0160,Platinum,M04,2023-09,Referral
+C0161,Gold,M02,2023-02,Referral
+C0162,Diamond,M04,2023-02,Referral
+C0163,Gold,M07,2023-09,Organic
+C0164,Gold,M02,2023-05,Organic
+C0165,Platinum,M08,2024-02,Partner
+C0166,Gold,M05,2023-01,Referral
+C0167,Platinum,M05,2023-08,Partner
+C0168,Platinum,M03,2023-11,Organic
+C0169,Gold,M08,2024-12,Referral
+C0170,Diamond,M01,2024-04,Organic
+C0171,Gold,M03,2024-10,Organic
+C0172,Gold,M04,2023-09,Organic
+C0173,Gold,M04,2023-11,Organic
+C0174,Diamond,M04,2023-11,Partner
+C0175,Gold,M02,2024-10,Organic
+C0176,Gold,M02,2024-12,Referral
+C0177,Gold,M01,2024-12,Referral
+C0178,Diamond,M05,2024-07,Referral
+C0179,Diamond,M03,2024-01,Referral
+C0180,Platinum,M05,2024-01,Organic
+C0181,Diamond,M05,2024-12,Partner
+C0182,Diamond,M06,2023-07,Paid Social
+C0183,Gold,M05,2023-09,Paid Social
+C0184,Gold,M06,2024-10,Referral
+C0185,Platinum,M05,2023-10,Organic
+C0186,Platinum,M06,2023-06,Partner
+C0187,Gold,M05,2024-02,Organic
+C0188,Gold,M03,2023-08,Organic
+C0189,Platinum,M02,2024-10,Organic
+C0190,Gold,M07,2024-10,Paid Social
+C0191,Diamond,M03,2023-08,Referral
+C0192,Gold,M05,2024-01,Paid Social
+C0193,Gold,M02,2024-12,Paid Social
+C0194,Platinum,M04,2024-06,Organic
+C0195,Gold,M05,2023-06,Partner
+C0196,Gold,M06,2024-03,Referral
+C0197,Platinum,M05,2024-03,Referral
+C0198,Diamond,M03,2024-04,Organic
+C0199,Gold,M08,2023-01,Partner
+C0200,Gold,M05,2023-08,Organic
+C0201,Platinum,M07,2024-09,Organic
+C0202,Diamond,M06,2023-06,Referral
+C0203,Gold,M05,2023-08,Organic
+C0204,Gold,M08,2023-08,Organic
+C0205,Gold,M02,2023-05,Referral
+C0206,Gold,M08,2023-04,Referral
+C0207,Gold,M07,2023-09,Partner
+C0208,Platinum,M05,2024-09,Organic
+C0209,Gold,M06,2023-01,Paid Social
+C0210,Gold,M05,2023-07,Referral
+C0211,Platinum,M03,2023-02,Paid Social
+C0212,Platinum,M07,2024-02,Referral
+C0213,Gold,M02,2023-07,Referral
+C0214,Platinum,M03,2024-08,Partner
+C0215,Platinum,M05,2024-03,Organic
+C0216,Platinum,M07,2024-07,Organic
+C0217,Gold,M04,2024-04,Paid Social
+C0218,Gold,M04,2023-11,Paid Social
+C0219,Diamond,M01,2024-09,Organic
+C0220,Gold,M01,2023-12,Referral
+C0221,Gold,M01,2024-11,Partner
+C0222,Gold,M01,2024-12,Paid Social
+C0223,Platinum,M07,2024-03,Partner
+C0224,Diamond,M07,2024-05,Referral
+C0225,Gold,M07,2023-07,Paid Social
+C0226,Diamond,M01,2024-08,Organic
+C0227,Gold,M01,2024-05,Partner
+C0228,Platinum,M03,2024-10,Referral
+C0229,Platinum,M05,2023-07,Paid Social
+C0230,Gold,M03,2024-07,Referral
+C0231,Gold,M04,2023-12,Referral
+C0232,Gold,M02,2023-05,Paid Social
+C0233,Diamond,M06,2023-05,Referral
+C0234,Platinum,M03,2024-02,Partner
+C0235,Diamond,M01,2023-08,Referral
+C0236,Platinum,M06,2023-03,Referral
+C0237,Gold,M08,2023-11,Organic
+C0238,Platinum,M01,2024-04,Referral
+C0239,Gold,M04,2023-08,Referral
+C0240,Gold,M07,2024-11,Organic
+C0241,Platinum,M06,2024-07,Organic
+C0242,Platinum,M07,2024-01,Paid Social
+C0243,Gold,M04,2024-11,Paid Social
+C0244,Gold,M03,2023-11,Paid Social
+C0245,Platinum,M06,2023-04,Organic
+C0246,Platinum,M02,2023-01,Organic
+C0247,Platinum,M02,2024-11,Organic
+C0248,Gold,M05,2024-12,Paid Social
+C0249,Gold,M06,2024-06,Partner
+C0250,Gold,M01,2023-03,Organic
+C0251,Platinum,M05,2023-08,Paid Social
+C0252,Platinum,M03,2023-01,Organic
+C0253,Gold,M05,2023-02,Organic
+C0254,Gold,M08,2023-06,Organic
+C0255,Gold,M01,2024-02,Organic
+C0256,Platinum,M08,2023-02,Paid Social
+C0257,Platinum,M04,2024-12,Partner
+C0258,Gold,M07,2023-11,Organic
+C0259,Gold,M04,2023-07,Referral
+C0260,Platinum,M03,2024-01,Paid Social
+C0261,Gold,M07,2024-07,Partner
+C0262,Platinum,M06,2023-08,Referral
+C0263,Gold,M02,2023-02,Organic
+C0264,Gold,M06,2023-02,Referral
+C0265,Diamond,M07,2024-09,Organic
+C0266,Gold,M04,2023-03,Partner
+C0267,Gold,M08,2024-04,Referral
+C0268,Gold,M06,2023-10,Paid Social
+C0269,Gold,M03,2024-07,Organic
+C0270,Gold,M01,2023-02,Referral
+C0271,Gold,M06,2024-10,Partner
+C0272,Gold,M02,2024-05,Referral
+C0273,Gold,M07,2023-11,Referral
+C0274,Platinum,M05,2023-05,Partner
+C0275,Platinum,M04,2024-12,Partner
+C0276,Gold,M02,2023-08,Organic
+C0277,Gold,M06,2023-12,Referral
+C0278,Gold,M02,2023-10,Referral
+C0279,Diamond,M04,2023-06,Referral
+C0280,Platinum,M07,2023-10,Organic
+C0281,Gold,M08,2023-04,Organic
+C0282,Gold,M08,2023-01,Partner
+C0283,Gold,M08,2023-07,Partner
+C0284,Gold,M05,2023-03,Paid Social
+C0285,Platinum,M02,2023-10,Partner
+C0286,Gold,M07,2024-09,Paid Social
+C0287,Gold,M07,2023-04,Paid Social
+C0288,Gold,M08,2023-01,Paid Social
+C0289,Gold,M06,2023-03,Referral
+C0290,Gold,M02,2024-01,Referral
+C0291,Platinum,M05,2023-07,Organic
+C0292,Gold,M04,2023-12,Referral
+C0293,Diamond,M07,2023-01,Organic
+C0294,Gold,M04,2023-08,Organic
+C0295,Platinum,M03,2023-10,Referral
+C0296,Diamond,M01,2023-11,Referral
+C0297,Diamond,M07,2024-02,Organic
+C0298,Platinum,M07,2024-07,Paid Social
+C0299,Platinum,M01,2023-12,Partner
+C0300,Platinum,M04,2024-09,Organic
+C0301,Platinum,M04,2024-01,Organic
+C0302,Gold,M04,2023-07,Organic
+C0303,Gold,M08,2023-06,Paid Social
+C0304,Gold,M02,2023-08,Paid Social
+C0305,Platinum,M03,2024-03,Organic
+C0306,Gold,M02,2023-06,Paid Social
+C0307,Gold,M02,2024-10,Organic
+C0308,Platinum,M08,2023-12,Referral
+C0309,Gold,M08,2024-09,Partner
+C0310,Gold,M01,2024-05,Organic
+C0311,Gold,M06,2023-09,Organic
+C0312,Gold,M02,2023-06,Referral
+C0313,Gold,M02,2024-06,Referral
+C0314,Gold,M03,2023-08,Partner
+C0315,Gold,M02,2023-06,Partner
+C0316,Gold,M04,2024-11,Organic
+C0317,Gold,M08,2023-12,Organic
+C0318,Platinum,M05,2023-02,Paid Social
+C0319,Gold,M06,2023-12,Organic
+C0320,Diamond,M04,2023-12,Partner
+C0321,Diamond,M01,2024-09,Paid Social
+C0322,Gold,M01,2024-06,Organic
+C0323,Gold,M03,2023-05,Paid Social
+C0324,Gold,M02,2023-04,Organic
+C0325,Platinum,M07,2024-03,Referral
+C0326,Platinum,M07,2023-02,Referral
+C0327,Platinum,M07,2023-08,Referral
+C0328,Gold,M06,2023-04,Paid Social
+C0329,Platinum,M05,2023-01,Paid Social
+C0330,Gold,M06,2024-11,Partner
+C0331,Platinum,M04,2023-03,Partner
+C0332,Gold,M06,2023-01,Referral
+C0333,Platinum,M07,2024-11,Organic
+C0334,Platinum,M07,2023-05,Paid Social
+C0335,Gold,M05,2024-08,Partner
+C0336,Platinum,M01,2023-01,Organic
+C0337,Gold,M06,2023-04,Referral
+C0338,Platinum,M03,2023-03,Referral
+C0339,Gold,M06,2024-05,Organic
+C0340,Diamond,M05,2024-03,Paid Social
+C0341,Gold,M08,2023-12,Referral
+C0342,Diamond,M03,2023-06,Paid Social
+C0343,Platinum,M08,2023-03,Paid Social
+C0344,Platinum,M07,2024-02,Paid Social
+C0345,Platinum,M03,2023-06,Referral
+C0346,Platinum,M04,2024-03,Organic
+C0347,Diamond,M05,2024-05,Paid Social
+C0348,Gold,M07,2024-09,Paid Social
+C0349,Platinum,M06,2023-12,Referral
+C0350,Gold,M07,2023-01,Partner
+C0351,Platinum,M03,2023-07,Organic
+C0352,Gold,M05,2024-09,Partner
+C0353,Platinum,M04,2024-01,Organic
+C0354,Platinum,M08,2024-03,Organic
+C0355,Gold,M03,2023-11,Referral
+C0356,Gold,M05,2023-04,Organic
+C0357,Platinum,M01,2024-10,Organic
+C0358,Platinum,M07,2024-07,Organic
+C0359,Gold,M04,2024-12,Referral
+C0360,Platinum,M03,2024-09,Paid Social
+C0361,Diamond,M05,2023-07,Organic
+C0362,Gold,M04,2023-07,Paid Social
+C0363,Gold,M07,2023-06,Paid Social
+C0364,Gold,M05,2024-11,Organic
+C0365,Platinum,M05,2024-02,Organic
+C0366,Gold,M01,2023-11,Partner
+C0367,Platinum,M01,2024-12,Paid Social
+C0368,Platinum,M04,2024-03,Referral
+C0369,Gold,M08,2024-10,Paid Social
+C0370,Diamond,M08,2024-12,Organic
+C0371,Platinum,M06,2023-02,Referral
+C0372,Gold,M06,2023-09,Paid Social
+C0373,Gold,M04,2024-06,Organic
+C0374,Gold,M02,2024-08,Paid Social
+C0375,Gold,M01,2023-04,Referral
+C0376,Gold,M03,2023-08,Paid Social
+C0377,Diamond,M03,2024-02,Referral
+C0378,Gold,M02,2024-08,Referral
+C0379,Gold,M03,2023-03,Organic
+C0380,Platinum,M01,2024-03,Organic
+C0381,Platinum,M05,2023-08,Paid Social
+C0382,Diamond,M08,2023-06,Organic
+C0383,Platinum,M06,2024-01,Organic
+C0384,Gold,M04,2023-10,Organic
+C0385,Gold,M04,2024-04,Organic
+C0386,Diamond,M03,2023-08,Paid Social
+C0387,Platinum,M02,2024-08,Referral
+C0388,Diamond,M05,2023-02,Partner
+C0389,Gold,M05,2024-09,Organic
+C0390,Platinum,M01,2023-01,Paid Social
+C0391,Platinum,M04,2024-06,Referral
+C0392,Gold,M03,2023-09,Referral
+C0393,Platinum,M02,2023-10,Partner
+C0394,Platinum,M06,2023-01,Partner
+C0395,Gold,M05,2024-05,Partner
+C0396,Gold,M06,2023-04,Organic
+C0397,Platinum,M06,2024-04,Organic
+C0398,Gold,M08,2024-06,Paid Social
+C0399,Gold,M07,2024-09,Organic
+C0400,Gold,M05,2024-05,Paid Social

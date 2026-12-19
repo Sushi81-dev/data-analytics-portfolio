@@ -1,0 +1,684 @@
+customer_id,month,campaign_type,reactivated,cost_usd
+C0058,2025-01,Email,1,0.5
+C0121,2025-01,Email,0,0.5
+C0148,2025-01,Email,0,0.5
+C0201,2025-01,Email,0,0.5
+C0207,2025-01,Email,0,0.5
+C0239,2025-01,Email,0,0.5
+C0272,2025-01,Email,0,0.5
+C0341,2025-01,Personal call,1,12.0
+C0367,2025-01,Email,0,0.5
+C0382,2025-01,Personalised offer,0,35.0
+C0019,2025-02,Personalised offer,0,35.0
+C0035,2025-02,Personal call,0,12.0
+C0038,2025-02,Personalised offer,0,35.0
+C0058,2025-02,Email,0,0.5
+C0063,2025-02,Email,1,0.5
+C0068,2025-02,Personal call,1,12.0
+C0086,2025-02,Personal call,0,12.0
+C0088,2025-02,Personalised offer,0,35.0
+C0105,2025-02,Email,0,0.5
+C0108,2025-02,Personalised offer,0,35.0
+C0121,2025-02,Email,0,0.5
+C0122,2025-02,Email,0,0.5
+C0144,2025-02,Personal call,0,12.0
+C0148,2025-02,Email,0,0.5
+C0206,2025-02,Email,0,0.5
+C0207,2025-02,Personalised offer,0,35.0
+C0222,2025-02,Personalised offer,0,35.0
+C0253,2025-02,Email,0,0.5
+C0256,2025-02,Email,0,0.5
+C0272,2025-02,Email,0,0.5
+C0300,2025-02,Personal call,1,12.0
+C0301,2025-02,Personalised offer,0,35.0
+C0316,2025-02,Personal call,1,12.0
+C0331,2025-02,Personalised offer,0,35.0
+C0341,2025-02,Email,1,0.5
+C0342,2025-02,Personalised offer,0,35.0
+C0348,2025-02,Personalised offer,0,35.0
+C0367,2025-02,Email,0,0.5
+C0387,2025-02,Personal call,0,12.0
+C0397,2025-02,Email,0,0.5
+C0019,2025-03,Email,0,0.5
+C0022,2025-03,Email,0,0.5
+C0025,2025-03,Personal call,0,12.0
+C0035,2025-03,Email,0,0.5
+C0037,2025-03,Email,0,0.5
+C0038,2025-03,Personalised offer,1,35.0
+C0063,2025-03,Personalised offer,0,35.0
+C0066,2025-03,Personalised offer,0,35.0
+C0084,2025-03,Personal call,0,12.0
+C0086,2025-03,Email,0,0.5
+C0100,2025-03,Personalised offer,0,35.0
+C0105,2025-03,Email,0,0.5
+C0108,2025-03,Email,1,0.5
+C0119,2025-03,Personalised offer,0,35.0
+C0121,2025-03,Personal call,0,12.0
+C0122,2025-03,Personalised offer,1,35.0
+C0137,2025-03,Personalised offer,0,35.0
+C0144,2025-03,Personal call,0,12.0
+C0170,2025-03,Personal call,0,12.0
+C0177,2025-03,Personalised offer,0,35.0
+C0178,2025-03,Personalised offer,0,35.0
+C0182,2025-03,Personal call,0,12.0
+C0201,2025-03,Email,0,0.5
+C0206,2025-03,Email,0,0.5
+C0207,2025-03,Personal call,0,12.0
+C0222,2025-03,Personalised offer,0,35.0
+C0239,2025-03,Email,1,0.5
+C0245,2025-03,Personal call,1,12.0
+C0253,2025-03,Email,0,0.5
+C0256,2025-03,Email,1,0.5
+C0272,2025-03,Personalised offer,0,35.0
+C0300,2025-03,Email,0,0.5
+C0332,2025-03,Personal call,0,12.0
+C0333,2025-03,Personal call,0,12.0
+C0334,2025-03,Personalised offer,0,35.0
+C0353,2025-03,Email,0,0.5
+C0358,2025-03,Personalised offer,0,35.0
+C0366,2025-03,Email,1,0.5
+C0372,2025-03,Email,0,0.5
+C0397,2025-03,Email,0,0.5
+C0019,2025-04,Email,0,0.5
+C0025,2025-04,Email,0,0.5
+C0057,2025-04,Email,0,0.5
+C0063,2025-04,Personal call,1,12.0
+C0074,2025-04,Email,0,0.5
+C0083,2025-04,Personalised offer,0,35.0
+C0086,2025-04,Personal call,0,12.0
+C0088,2025-04,Personalised offer,0,35.0
+C0105,2025-04,Email,0,0.5
+C0108,2025-04,Email,0,0.5
+C0121,2025-04,Personalised offer,1,35.0
+C0144,2025-04,Email,0,0.5
+C0161,2025-04,Personalised offer,1,35.0
+C0167,2025-04,Personal call,0,12.0
+C0170,2025-04,Email,0,0.5
+C0177,2025-04,Personalised offer,0,35.0
+C0194,2025-04,Personal call,0,12.0
+C0201,2025-04,Personalised offer,0,35.0
+C0222,2025-04,Personalised offer,0,35.0
+C0238,2025-04,Personal call,1,12.0
+C0239,2025-04,Email,0,0.5
+C0245,2025-04,Personal call,0,12.0
+C0251,2025-04,Personal call,1,12.0
+C0272,2025-04,Personal call,0,12.0
+C0289,2025-04,Email,0,0.5
+C0300,2025-04,Email,0,0.5
+C0329,2025-04,Personal call,0,12.0
+C0330,2025-04,Personalised offer,0,35.0
+C0332,2025-04,Personal call,1,12.0
+C0333,2025-04,Personalised offer,0,35.0
+C0342,2025-04,Personal call,1,12.0
+C0348,2025-04,Personalised offer,1,35.0
+C0350,2025-04,Email,0,0.5
+C0353,2025-04,Email,0,0.5
+C0355,2025-04,Personalised offer,0,35.0
+C0357,2025-04,Personal call,0,12.0
+C0358,2025-04,Personalised offer,0,35.0
+C0366,2025-04,Email,0,0.5
+C0382,2025-04,Email,0,0.5
+C0385,2025-04,Personal call,1,12.0
+C0389,2025-04,Email,0,0.5
+C0397,2025-04,Personalised offer,0,35.0
+C0005,2025-05,Email,0,0.5
+C0019,2025-05,Email,0,0.5
+C0025,2025-05,Email,0,0.5
+C0035,2025-05,Personalised offer,0,35.0
+C0037,2025-05,Email,0,0.5
+C0038,2025-05,Personalised offer,0,35.0
+C0052,2025-05,Email,0,0.5
+C0057,2025-05,Personal call,0,12.0
+C0058,2025-05,Personal call,1,12.0
+C0066,2025-05,Email,0,0.5
+C0074,2025-05,Personal call,0,12.0
+C0083,2025-05,Personal call,0,12.0
+C0088,2025-05,Personalised offer,0,35.0
+C0095,2025-05,Email,0,0.5
+C0097,2025-05,Email,0,0.5
+C0100,2025-05,Personal call,0,12.0
+C0105,2025-05,Email,0,0.5
+C0107,2025-05,Personalised offer,0,35.0
+C0108,2025-05,Personal call,0,12.0
+C0144,2025-05,Personalised offer,0,35.0
+C0148,2025-05,Personalised offer,0,35.0
+C0161,2025-05,Email,0,0.5
+C0167,2025-05,Personal call,1,12.0
+C0201,2025-05,Email,0,0.5
+C0207,2025-05,Email,0,0.5
+C0211,2025-05,Email,0,0.5
+C0236,2025-05,Personalised offer,0,35.0
+C0238,2025-05,Email,0,0.5
+C0239,2025-05,Personalised offer,1,35.0
+C0251,2025-05,Personalised offer,0,35.0
+C0253,2025-05,Email,0,0.5
+C0272,2025-05,Personal call,1,12.0
+C0276,2025-05,Email,0,0.5
+C0281,2025-05,Personalised offer,0,35.0
+C0289,2025-05,Email,0,0.5
+C0301,2025-05,Email,0,0.5
+C0307,2025-05,Personal call,0,12.0
+C0310,2025-05,Personalised offer,1,35.0
+C0316,2025-05,Personal call,0,12.0
+C0325,2025-05,Email,0,0.5
+C0330,2025-05,Personalised offer,0,35.0
+C0333,2025-05,Email,0,0.5
+C0334,2025-05,Email,0,0.5
+C0341,2025-05,Personal call,0,12.0
+C0342,2025-05,Personalised offer,0,35.0
+C0348,2025-05,Personalised offer,0,35.0
+C0350,2025-05,Email,0,0.5
+C0382,2025-05,Personalised offer,0,35.0
+C0389,2025-05,Personal call,0,12.0
+C0397,2025-05,Personal call,0,12.0
+C0398,2025-05,Personalised offer,0,35.0
+C0025,2025-06,Email,0,0.5
+C0027,2025-06,Personal call,0,12.0
+C0028,2025-06,Email,0,0.5
+C0029,2025-06,Personalised offer,1,35.0
+C0035,2025-06,Email,0,0.5
+C0037,2025-06,Personal call,0,12.0
+C0038,2025-06,Email,0,0.5
+C0052,2025-06,Email,0,0.5
+C0057,2025-06,Email,0,0.5
+C0058,2025-06,Personalised offer,0,35.0
+C0059,2025-06,Personalised offer,0,35.0
+C0066,2025-06,Personal call,0,12.0
+C0082,2025-06,Email,0,0.5
+C0083,2025-06,Personal call,0,12.0
+C0084,2025-06,Email,0,0.5
+C0088,2025-06,Personalised offer,1,35.0
+C0095,2025-06,Personalised offer,0,35.0
+C0097,2025-06,Personal call,0,12.0
+C0105,2025-06,Email,1,0.5
+C0106,2025-06,Personal call,1,12.0
+C0113,2025-06,Email,0,0.5
+C0121,2025-06,Personalised offer,0,35.0
+C0129,2025-06,Personal call,0,12.0
+C0137,2025-06,Email,0,0.5
+C0144,2025-06,Personal call,0,12.0
+C0148,2025-06,Personalised offer,0,35.0
+C0161,2025-06,Personalised offer,0,35.0
+C0164,2025-06,Email,0,0.5
+C0173,2025-06,Personalised offer,0,35.0
+C0201,2025-06,Personal call,0,12.0
+C0207,2025-06,Email,0,0.5
+C0220,2025-06,Email,0,0.5
+C0222,2025-06,Personalised offer,0,35.0
+C0239,2025-06,Personal call,0,12.0
+C0248,2025-06,Personalised offer,0,35.0
+C0251,2025-06,Email,0,0.5
+C0253,2025-06,Email,0,0.5
+C0254,2025-06,Personalised offer,0,35.0
+C0272,2025-06,Personalised offer,0,35.0
+C0277,2025-06,Personal call,0,12.0
+C0285,2025-06,Email,0,0.5
+C0289,2025-06,Personal call,0,12.0
+C0300,2025-06,Email,0,0.5
+C0310,2025-06,Personalised offer,0,35.0
+C0320,2025-06,Personalised offer,0,35.0
+C0330,2025-06,Email,0,0.5
+C0331,2025-06,Email,0,0.5
+C0332,2025-06,Email,0,0.5
+C0334,2025-06,Personalised offer,1,35.0
+C0342,2025-06,Email,0,0.5
+C0344,2025-06,Personal call,0,12.0
+C0348,2025-06,Personalised offer,0,35.0
+C0353,2025-06,Email,0,0.5
+C0355,2025-06,Personal call,1,12.0
+C0357,2025-06,Email,0,0.5
+C0372,2025-06,Email,0,0.5
+C0374,2025-06,Email,0,0.5
+C0385,2025-06,Personal call,0,12.0
+C0388,2025-06,Personal call,0,12.0
+C0389,2025-06,Personalised offer,0,35.0
+C0005,2025-07,Personal call,1,12.0
+C0028,2025-07,Email,0,0.5
+C0029,2025-07,Personalised offer,0,35.0
+C0034,2025-07,Personal call,1,12.0
+C0035,2025-07,Personal call,1,12.0
+C0037,2025-07,Email,0,0.5
+C0038,2025-07,Email,0,0.5
+C0066,2025-07,Personal call,0,12.0
+C0069,2025-07,Email,0,0.5
+C0082,2025-07,Personalised offer,0,35.0
+C0084,2025-07,Personalised offer,1,35.0
+C0085,2025-07,Email,0,0.5
+C0091,2025-07,Email,0,0.5
+C0097,2025-07,Personalised offer,1,35.0
+C0100,2025-07,Personal call,0,12.0
+C0101,2025-07,Personal call,1,12.0
+C0105,2025-07,Personal call,0,12.0
+C0107,2025-07,Email,0,0.5
+C0108,2025-07,Email,0,0.5
+C0119,2025-07,Personalised offer,0,35.0
+C0121,2025-07,Personal call,0,12.0
+C0122,2025-07,Email,0,0.5
+C0129,2025-07,Personal call,0,12.0
+C0137,2025-07,Personal call,1,12.0
+C0144,2025-07,Email,0,0.5
+C0161,2025-07,Email,0,0.5
+C0164,2025-07,Personalised offer,0,35.0
+C0167,2025-07,Email,0,0.5
+C0177,2025-07,Email,0,0.5
+C0193,2025-07,Personal call,0,12.0
+C0201,2025-07,Personal call,0,12.0
+C0207,2025-07,Personalised offer,0,35.0
+C0214,2025-07,Email,0,0.5
+C0220,2025-07,Personalised offer,1,35.0
+C0222,2025-07,Personal call,1,12.0
+C0236,2025-07,Personalised offer,0,35.0
+C0238,2025-07,Personalised offer,0,35.0
+C0246,2025-07,Email,0,0.5
+C0248,2025-07,Personal call,0,12.0
+C0251,2025-07,Email,0,0.5
+C0253,2025-07,Personal call,0,12.0
+C0254,2025-07,Personal call,1,12.0
+C0259,2025-07,Personal call,0,12.0
+C0272,2025-07,Email,0,0.5
+C0285,2025-07,Personalised offer,0,35.0
+C0289,2025-07,Email,0,0.5
+C0299,2025-07,Personalised offer,1,35.0
+C0300,2025-07,Personalised offer,0,35.0
+C0318,2025-07,Email,0,0.5
+C0329,2025-07,Email,0,0.5
+C0330,2025-07,Personal call,0,12.0
+C0344,2025-07,Email,0,0.5
+C0357,2025-07,Personal call,1,12.0
+C0358,2025-07,Personal call,0,12.0
+C0378,2025-07,Personal call,0,12.0
+C0381,2025-07,Personal call,0,12.0
+C0388,2025-07,Personal call,0,12.0
+C0399,2025-07,Email,0,0.5
+C0004,2025-08,Email,0,0.5
+C0005,2025-08,Personal call,0,12.0
+C0019,2025-08,Personalised offer,0,35.0
+C0028,2025-08,Email,0,0.5
+C0029,2025-08,Email,0,0.5
+C0034,2025-08,Email,0,0.5
+C0035,2025-08,Email,0,0.5
+C0040,2025-08,Personal call,0,12.0
+C0052,2025-08,Personalised offer,0,35.0
+C0057,2025-08,Email,0,0.5
+C0062,2025-08,Email,0,0.5
+C0063,2025-08,Email,0,0.5
+C0066,2025-08,Personalised offer,0,35.0
+C0069,2025-08,Email,0,0.5
+C0070,2025-08,Email,0,0.5
+C0084,2025-08,Personal call,0,12.0
+C0085,2025-08,Personalised offer,0,35.0
+C0091,2025-08,Personalised offer,0,35.0
+C0092,2025-08,Email,0,0.5
+C0100,2025-08,Email,0,0.5
+C0101,2025-08,Email,1,0.5
+C0108,2025-08,Email,0,0.5
+C0113,2025-08,Personalised offer,0,35.0
+C0119,2025-08,Email,0,0.5
+C0123,2025-08,Personalised offer,0,35.0
+C0129,2025-08,Email,0,0.5
+C0144,2025-08,Personal call,0,12.0
+C0148,2025-08,Email,0,0.5
+C0164,2025-08,Email,0,0.5
+C0167,2025-08,Email,0,0.5
+C0173,2025-08,Personal call,1,12.0
+C0177,2025-08,Personalised offer,0,35.0
+C0181,2025-08,Personalised offer,0,35.0
+C0193,2025-08,Personalised offer,0,35.0
+C0197,2025-08,Email,0,0.5
+C0201,2025-08,Personal call,0,12.0
+C0205,2025-08,Personal call,0,12.0
+C0209,2025-08,Personalised offer,0,35.0
+C0220,2025-08,Email,0,0.5
+C0222,2025-08,Personalised offer,0,35.0
+C0229,2025-08,Personal call,1,12.0
+C0236,2025-08,Personalised offer,0,35.0
+C0238,2025-08,Personal call,1,12.0
+C0254,2025-08,Personal call,0,12.0
+C0259,2025-08,Personalised offer,0,35.0
+C0276,2025-08,Email,1,0.5
+C0289,2025-08,Email,0,0.5
+C0296,2025-08,Personalised offer,0,35.0
+C0301,2025-08,Personal call,0,12.0
+C0310,2025-08,Personal call,0,12.0
+C0320,2025-08,Personal call,0,12.0
+C0325,2025-08,Email,0,0.5
+C0331,2025-08,Email,0,0.5
+C0332,2025-08,Personal call,1,12.0
+C0334,2025-08,Email,0,0.5
+C0341,2025-08,Personal call,0,12.0
+C0348,2025-08,Email,0,0.5
+C0353,2025-08,Personalised offer,0,35.0
+C0357,2025-08,Email,0,0.5
+C0362,2025-08,Personalised offer,0,35.0
+C0366,2025-08,Personal call,0,12.0
+C0372,2025-08,Personal call,1,12.0
+C0378,2025-08,Personalised offer,0,35.0
+C0379,2025-08,Email,0,0.5
+C0381,2025-08,Personal call,1,12.0
+C0382,2025-08,Personalised offer,0,35.0
+C0384,2025-08,Personal call,0,12.0
+C0388,2025-08,Personalised offer,0,35.0
+C0399,2025-08,Personal call,0,12.0
+C0004,2025-09,Personalised offer,0,35.0
+C0005,2025-09,Personal call,0,12.0
+C0025,2025-09,Personalised offer,0,35.0
+C0027,2025-09,Personal call,0,12.0
+C0028,2025-09,Email,1,0.5
+C0029,2025-09,Email,0,0.5
+C0034,2025-09,Email,0,0.5
+C0037,2025-09,Email,1,0.5
+C0041,2025-09,Personal call,0,12.0
+C0057,2025-09,Email,0,0.5
+C0058,2025-09,Personal call,0,12.0
+C0063,2025-09,Personalised offer,0,35.0
+C0067,2025-09,Personal call,0,12.0
+C0070,2025-09,Personal call,0,12.0
+C0074,2025-09,Personal call,1,12.0
+C0082,2025-09,Email,0,0.5
+C0084,2025-09,Personalised offer,0,35.0
+C0092,2025-09,Personalised offer,1,35.0
+C0096,2025-09,Email,0,0.5
+C0100,2025-09,Personalised offer,0,35.0
+C0105,2025-09,Personal call,0,12.0
+C0107,2025-09,Personalised offer,0,35.0
+C0108,2025-09,Email,0,0.5
+C0119,2025-09,Email,0,0.5
+C0120,2025-09,Personal call,0,12.0
+C0122,2025-09,Personal call,0,12.0
+C0123,2025-09,Email,0,0.5
+C0124,2025-09,Email,0,0.5
+C0137,2025-09,Personal call,0,12.0
+C0142,2025-09,Personal call,0,12.0
+C0144,2025-09,Email,0,0.5
+C0167,2025-09,Email,0,0.5
+C0173,2025-09,Email,0,0.5
+C0181,2025-09,Personalised offer,0,35.0
+C0182,2025-09,Personal call,0,12.0
+C0197,2025-09,Personalised offer,0,35.0
+C0201,2025-09,Email,0,0.5
+C0205,2025-09,Email,0,0.5
+C0207,2025-09,Personalised offer,0,35.0
+C0209,2025-09,Personal call,0,12.0
+C0210,2025-09,Personal call,0,12.0
+C0216,2025-09,Personal call,0,12.0
+C0220,2025-09,Personal call,1,12.0
+C0222,2025-09,Email,0,0.5
+C0229,2025-09,Email,0,0.5
+C0236,2025-09,Personal call,1,12.0
+C0238,2025-09,Personalised offer,0,35.0
+C0239,2025-09,Personal call,0,12.0
+C0245,2025-09,Personalised offer,0,35.0
+C0251,2025-09,Email,0,0.5
+C0272,2025-09,Personalised offer,0,35.0
+C0276,2025-09,Email,0,0.5
+C0285,2025-09,Email,1,0.5
+C0289,2025-09,Personalised offer,0,35.0
+C0296,2025-09,Personal call,1,12.0
+C0307,2025-09,Personalised offer,0,35.0
+C0313,2025-09,Personal call,0,12.0
+C0319,2025-09,Email,0,0.5
+C0320,2025-09,Personalised offer,0,35.0
+C0327,2025-09,Email,0,0.5
+C0330,2025-09,Personal call,0,12.0
+C0331,2025-09,Email,0,0.5
+C0334,2025-09,Personalised offer,1,35.0
+C0341,2025-09,Email,0,0.5
+C0344,2025-09,Personal call,1,12.0
+C0348,2025-09,Personalised offer,1,35.0
+C0355,2025-09,Personalised offer,0,35.0
+C0357,2025-09,Personal call,0,12.0
+C0358,2025-09,Personal call,0,12.0
+C0376,2025-09,Email,0,0.5
+C0379,2025-09,Email,0,0.5
+C0381,2025-09,Personalised offer,1,35.0
+C0388,2025-09,Personalised offer,0,35.0
+C0399,2025-09,Personalised offer,0,35.0
+C0005,2025-10,Personalised offer,0,35.0
+C0021,2025-10,Personalised offer,0,35.0
+C0027,2025-10,Personal call,0,12.0
+C0028,2025-10,Personalised offer,1,35.0
+C0029,2025-10,Email,0,0.5
+C0034,2025-10,Email,0,0.5
+C0037,2025-10,Email,0,0.5
+C0038,2025-10,Email,0,0.5
+C0041,2025-10,Personal call,0,12.0
+C0046,2025-10,Personal call,0,12.0
+C0057,2025-10,Email,0,0.5
+C0063,2025-10,Email,0,0.5
+C0066,2025-10,Personalised offer,0,35.0
+C0067,2025-10,Email,0,0.5
+C0074,2025-10,Personal call,0,12.0
+C0082,2025-10,Personalised offer,0,35.0
+C0083,2025-10,Email,0,0.5
+C0084,2025-10,Email,0,0.5
+C0086,2025-10,Personalised offer,0,35.0
+C0088,2025-10,Email,0,0.5
+C0092,2025-10,Personalised offer,0,35.0
+C0096,2025-10,Personal call,1,12.0
+C0097,2025-10,Personalised offer,0,35.0
+C0107,2025-10,Personalised offer,0,35.0
+C0108,2025-10,Email,1,0.5
+C0113,2025-10,Email,0,0.5
+C0120,2025-10,Email,0,0.5
+C0121,2025-10,Email,0,0.5
+C0123,2025-10,Personalised offer,0,35.0
+C0124,2025-10,Email,0,0.5
+C0129,2025-10,Personalised offer,1,35.0
+C0137,2025-10,Personal call,0,12.0
+C0144,2025-10,Personalised offer,0,35.0
+C0164,2025-10,Personalised offer,0,35.0
+C0173,2025-10,Personalised offer,1,35.0
+C0182,2025-10,Personalised offer,1,35.0
+C0195,2025-10,Personal call,0,12.0
+C0201,2025-10,Personalised offer,1,35.0
+C0207,2025-10,Personal call,1,12.0
+C0209,2025-10,Personalised offer,0,35.0
+C0210,2025-10,Email,0,0.5
+C0214,2025-10,Personalised offer,0,35.0
+C0216,2025-10,Personal call,0,12.0
+C0222,2025-10,Email,0,0.5
+C0236,2025-10,Email,0,0.5
+C0245,2025-10,Email,0,0.5
+C0253,2025-10,Email,0,0.5
+C0254,2025-10,Personal call,0,12.0
+C0259,2025-10,Personalised offer,0,35.0
+C0261,2025-10,Email,0,0.5
+C0272,2025-10,Email,0,0.5
+C0286,2025-10,Email,0,0.5
+C0289,2025-10,Email,0,0.5
+C0296,2025-10,Personalised offer,0,35.0
+C0299,2025-10,Personal call,0,12.0
+C0301,2025-10,Personalised offer,0,35.0
+C0307,2025-10,Email,0,0.5
+C0310,2025-10,Personalised offer,1,35.0
+C0318,2025-10,Personalised offer,0,35.0
+C0319,2025-10,Personalised offer,0,35.0
+C0324,2025-10,Personalised offer,0,35.0
+C0325,2025-10,Personalised offer,0,35.0
+C0330,2025-10,Email,1,0.5
+C0331,2025-10,Personalised offer,0,35.0
+C0334,2025-10,Email,0,0.5
+C0339,2025-10,Email,0,0.5
+C0341,2025-10,Email,0,0.5
+C0342,2025-10,Personalised offer,0,35.0
+C0358,2025-10,Personalised offer,0,35.0
+C0372,2025-10,Personalised offer,0,35.0
+C0378,2025-10,Email,0,0.5
+C0379,2025-10,Email,0,0.5
+C0382,2025-10,Personalised offer,0,35.0
+C0384,2025-10,Email,0,0.5
+C0388,2025-10,Personal call,0,12.0
+C0399,2025-10,Email,0,0.5
+C0002,2025-11,Personalised offer,0,35.0
+C0004,2025-11,Personal call,1,12.0
+C0008,2025-11,Personalised offer,0,35.0
+C0021,2025-11,Email,0,0.5
+C0025,2025-11,Personal call,1,12.0
+C0027,2025-11,Personalised offer,0,35.0
+C0028,2025-11,Personal call,1,12.0
+C0029,2025-11,Personal call,0,12.0
+C0034,2025-11,Personal call,0,12.0
+C0037,2025-11,Personal call,0,12.0
+C0041,2025-11,Personal call,0,12.0
+C0046,2025-11,Email,0,0.5
+C0054,2025-11,Personalised offer,0,35.0
+C0057,2025-11,Email,0,0.5
+C0060,2025-11,Personalised offer,0,35.0
+C0064,2025-11,Personal call,0,12.0
+C0066,2025-11,Personal call,0,12.0
+C0069,2025-11,Personalised offer,0,35.0
+C0074,2025-11,Personalised offer,0,35.0
+C0078,2025-11,Personalised offer,0,35.0
+C0083,2025-11,Email,0,0.5
+C0084,2025-11,Email,0,0.5
+C0085,2025-11,Email,0,0.5
+C0092,2025-11,Personalised offer,0,35.0
+C0097,2025-11,Email,0,0.5
+C0100,2025-11,Personalised offer,0,35.0
+C0105,2025-11,Personal call,0,12.0
+C0108,2025-11,Personalised offer,0,35.0
+C0119,2025-11,Email,0,0.5
+C0121,2025-11,Personalised offer,1,35.0
+C0123,2025-11,Email,0,0.5
+C0124,2025-11,Personal call,0,12.0
+C0137,2025-11,Personal call,1,12.0
+C0139,2025-11,Email,0,0.5
+C0142,2025-11,Personal call,0,12.0
+C0144,2025-11,Email,0,0.5
+C0164,2025-11,Personal call,0,12.0
+C0167,2025-11,Email,0,0.5
+C0170,2025-11,Email,0,0.5
+C0171,2025-11,Email,0,0.5
+C0181,2025-11,Email,0,0.5
+C0184,2025-11,Email,0,0.5
+C0197,2025-11,Email,0,0.5
+C0201,2025-11,Personalised offer,0,35.0
+C0205,2025-11,Email,0,0.5
+C0207,2025-11,Email,0,0.5
+C0209,2025-11,Personal call,0,12.0
+C0210,2025-11,Email,0,0.5
+C0214,2025-11,Personalised offer,0,35.0
+C0215,2025-11,Personal call,0,12.0
+C0220,2025-11,Email,0,0.5
+C0222,2025-11,Personalised offer,0,35.0
+C0229,2025-11,Email,0,0.5
+C0239,2025-11,Personalised offer,0,35.0
+C0254,2025-11,Email,1,0.5
+C0259,2025-11,Personal call,0,12.0
+C0261,2025-11,Personal call,0,12.0
+C0272,2025-11,Personalised offer,0,35.0
+C0276,2025-11,Email,0,0.5
+C0280,2025-11,Personalised offer,0,35.0
+C0285,2025-11,Email,0,0.5
+C0288,2025-11,Personalised offer,0,35.0
+C0291,2025-11,Personalised offer,0,35.0
+C0296,2025-11,Personal call,0,12.0
+C0299,2025-11,Email,0,0.5
+C0301,2025-11,Personalised offer,0,35.0
+C0307,2025-11,Personalised offer,0,35.0
+C0310,2025-11,Personalised offer,0,35.0
+C0313,2025-11,Email,0,0.5
+C0314,2025-11,Personal call,0,12.0
+C0319,2025-11,Email,0,0.5
+C0324,2025-11,Email,0,0.5
+C0325,2025-11,Personalised offer,0,35.0
+C0332,2025-11,Email,0,0.5
+C0333,2025-11,Personal call,0,12.0
+C0334,2025-11,Personal call,0,12.0
+C0339,2025-11,Email,0,0.5
+C0348,2025-11,Personalised offer,1,35.0
+C0353,2025-11,Personal call,0,12.0
+C0362,2025-11,Personalised offer,0,35.0
+C0372,2025-11,Personal call,1,12.0
+C0378,2025-11,Personal call,1,12.0
+C0379,2025-11,Email,0,0.5
+C0381,2025-11,Personalised offer,0,35.0
+C0382,2025-11,Personalised offer,1,35.0
+C0384,2025-11,Email,0,0.5
+C0388,2025-11,Personalised offer,0,35.0
+C0391,2025-11,Personalised offer,1,35.0
+C0004,2025-12,Email,0,0.5
+C0009,2025-12,Personalised offer,0,35.0
+C0021,2025-12,Email,0,0.5
+C0023,2025-12,Personalised offer,0,35.0
+C0029,2025-12,Personalised offer,0,35.0
+C0034,2025-12,Personalised offer,0,35.0
+C0038,2025-12,Personalised offer,0,35.0
+C0055,2025-12,Personal call,0,12.0
+C0057,2025-12,Personalised offer,0,35.0
+C0060,2025-12,Personalised offer,0,35.0
+C0064,2025-12,Personal call,1,12.0
+C0074,2025-12,Personalised offer,1,35.0
+C0078,2025-12,Personal call,0,12.0
+C0082,2025-12,Personal call,1,12.0
+C0084,2025-12,Personalised offer,0,35.0
+C0085,2025-12,Personal call,0,12.0
+C0086,2025-12,Email,0,0.5
+C0091,2025-12,Email,0,0.5
+C0092,2025-12,Personal call,0,12.0
+C0097,2025-12,Email,0,0.5
+C0099,2025-12,Personalised offer,0,35.0
+C0108,2025-12,Email,0,0.5
+C0113,2025-12,Personalised offer,0,35.0
+C0119,2025-12,Personalised offer,0,35.0
+C0120,2025-12,Personal call,0,12.0
+C0125,2025-12,Personal call,0,12.0
+C0130,2025-12,Personalised offer,0,35.0
+C0139,2025-12,Email,0,0.5
+C0142,2025-12,Email,0,0.5
+C0144,2025-12,Personal call,0,12.0
+C0149,2025-12,Personalised offer,0,35.0
+C0166,2025-12,Personalised offer,0,35.0
+C0167,2025-12,Email,0,0.5
+C0171,2025-12,Email,0,0.5
+C0173,2025-12,Personal call,0,12.0
+C0181,2025-12,Personal call,0,12.0
+C0195,2025-12,Personal call,1,12.0
+C0197,2025-12,Personalised offer,0,35.0
+C0201,2025-12,Personal call,0,12.0
+C0205,2025-12,Personalised offer,0,35.0
+C0207,2025-12,Personal call,0,12.0
+C0209,2025-12,Email,0,0.5
+C0220,2025-12,Personalised offer,0,35.0
+C0222,2025-12,Email,0,0.5
+C0229,2025-12,Personal call,0,12.0
+C0245,2025-12,Personal call,0,12.0
+C0251,2025-12,Personalised offer,0,35.0
+C0261,2025-12,Email,0,0.5
+C0271,2025-12,Personalised offer,0,35.0
+C0272,2025-12,Personal call,0,12.0
+C0276,2025-12,Email,0,0.5
+C0278,2025-12,Email,1,0.5
+C0280,2025-12,Email,0,0.5
+C0286,2025-12,Email,0,0.5
+C0288,2025-12,Personal call,0,12.0
+C0291,2025-12,Personalised offer,0,35.0
+C0293,2025-12,Personalised offer,0,35.0
+C0299,2025-12,Personal call,0,12.0
+C0303,2025-12,Personal call,0,12.0
+C0307,2025-12,Personal call,0,12.0
+C0313,2025-12,Personal call,0,12.0
+C0314,2025-12,Personalised offer,1,35.0
+C0316,2025-12,Personalised offer,0,35.0
+C0318,2025-12,Personalised offer,0,35.0
+C0319,2025-12,Personal call,0,12.0
+C0324,2025-12,Email,0,0.5
+C0326,2025-12,Personalised offer,0,35.0
+C0327,2025-12,Personal call,0,12.0
+C0331,2025-12,Email,0,0.5
+C0332,2025-12,Personalised offer,0,35.0
+C0333,2025-12,Personal call,1,12.0
+C0334,2025-12,Email,0,0.5
+C0339,2025-12,Personalised offer,0,35.0
+C0342,2025-12,Email,0,0.5
+C0348,2025-12,Personal call,1,12.0
+C0355,2025-12,Personal call,0,12.0
+C0358,2025-12,Email,1,0.5
+C0368,2025-12,Personal call,0,12.0
+C0378,2025-12,Personal call,0,12.0
+C0379,2025-12,Personal call,0,12.0
+C0381,2025-12,Personal call,0,12.0
+C0384,2025-12,Email,0,0.5
+C0397,2025-12,Personal call,1,12.0
+C0398,2025-12,Email,0,0.5
+C0399,2025-12,Personal call,1,12.0
